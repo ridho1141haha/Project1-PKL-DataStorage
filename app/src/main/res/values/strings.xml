@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Catatan Storage PKL</string>
+    <string name="header_title">Data Storage PKL</string>
+    <string name="header_subtitle">Pertemuan I • SharedPreferences (Java)</string>
+    <string name="section_form_title">Form Input Data</string>
+    <string name="label_nama">Nama Siswa</string>
+    <string name="hint_nama">Nama Siswa</string>
+    <string name="label_catatan">Catatan / Target Harian</string>
+    <string name="hint_catatan">Catatan / Target Harian</string>
+    <string name="label_counter">Counter Aktivitas (putInt)</string>
+    <string name="btn_tambah_text">+1</string>
+    <string name="btn_simpan_text">Simpan Data</string>
+    <string name="btn_hapus_text">Hapus Data (Clear)</string>
+    <string name="section_hasil_title">Data Tersimpan (SharedPreferences)</string>
+    <string name="hasil_kosong">Belum ada data tersimpan</string>
+    <string name="toast_simpan">Data berhasil disimpan ke SharedPreferences!</string>
+    <string name="toast_hapus">Semua data berhasil dihapus!</string>
+</resources>
